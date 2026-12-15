@@ -6,7 +6,7 @@
             <% loop $WeeklyHours %>
                 <tr class="<% if $IsToday %>bg-base-200 font-semibold<% end_if %>">
                     <th scope="row" class="font-medium"<% if $IsToday %> aria-current="date"<% end_if %>>$Day.XML</th>
-                    <td class="text-right tabular-nums"><% if $IsClosed %><span class="opacity-60"><%t Antlion\\StoreLocation.Closed 'Closed' %></span><% else %>$Opens.XML – $Closes.XML<% end_if %></td>
+                    <td class="text-right tabular-nums"><% if $IsClosed %><span class="opacity-70"><%t Antlion\\StoreLocation.Closed 'Closed' %></span><% else %>$Opens.XML – $Closes.XML<% end_if %></td>
                 </tr>
             <% end_loop %>
         </tbody>
